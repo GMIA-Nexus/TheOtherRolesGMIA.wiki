@@ -126,6 +126,7 @@ The Detective's other feature shows when they report a corpse: they receive clue
 -----------------------
 
 ## Sherlock
+### **Team: Crewmates**
 The Sherlock is a Crewmate that can investigate a specific kill during a limited amount of time.  
 It needs to recharge by doing tasks.
 
