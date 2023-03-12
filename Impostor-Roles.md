@@ -1,3 +1,56 @@
+## Guesser
+### **Team: Crewmates or Impostors**
+The Guesser can be a Crewmate or an Impostor (depending on the settings).\
+The Guesser can shoot players during the meeting, by guessing its role. If the guess is wrong, the Guesser dies instead.\
+You can select how many players can be shot per game and if multiple players can be shot during a single meeting.\
+The guesses Impostor and Crewmate are only right, if the player is part of the corresponding team and has no special role.\
+You can only shoot during the voting time.\
+Depending on the options, the Guesser can't guess the shielded player and depending on the Medic options the Medic/shielded player might be notified (no one will die, independently of what the Guesser guessed).\
+\
+**NOTE:**
+- If a player gets shot, you'll get back your votes
+- You can't guess the role **Nice Mini** for obvious reasons
+- You can't guess the role **Lover**, you'll have to guess the primary role of one of the Lovers, to kill both of them
+- Jester wins won't be triggered, if the Guesser shoots the Jester before the Jester gets voted out
+
+### Game Options
+| Name                                            | Description |
+| ----------------------------------------------- | :---------: |
+| Guesser Spawn Chance                            |      -      |
+| Chance That The Guesser Is An Impostor          |      -      |
+| Guesser Number Of Shots Per Game                |      -      |
+| Guesser Can Shoot Multiple Times Per Meeting    |      -      |
+| Guesses Visible In Ghost Chat                   |      -      |
+| Guesses Ignore The Medic Shield                 |      -      |
+| Evil Guesser Can Guess The Spy                  |      -      |
+| Both Guesser Spawn Rate                         |      -      |
+| Guesser Can't Guess Snitch When Tasks Completed |      -      |
+-----------------------
+
+## Mini
+### **Team: Crewmates or Impostors**
+The Mini can be a Crewmate (67% chance) or an Impostor (33% chance).\
+The Mini's character is smaller and hence visible to everyone in the game.\
+The Mini cannot be killed until it turns 18 years old, however it can be voted out.\
+**Impostor Mini:**
+  - While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
+  - If it gets thrown out of the ship, everything is fine.
+
+**Crewmate Mini:**
+  - The Crewmate Mini aims to play out the strength its invincibility in the early game.
+  - If it gets thrown out of the ship before it turns 18, everyone loses. So think twice before you vote out a Mini.
+
+**NOTE:**
+- If the Sheriff tries to kill the Mini before it's fully grown, they die, no matter if the Mini is a Crewmate or Impostor
+- The Sheriff can kill the Impostor Mini, but only if it's fully grown up
+
+### Game Options
+| Name              |       Description        |
+| ----------------- | :----------------------: |
+| Mini Spawn Chance |            -             |
+| Mini              | Mini Growing Up Duration |
+-----------------------
+
 ## Mafia
 ### **Team: Impostors**
 The Mafia are a group of three Impostors.\
