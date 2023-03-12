@@ -3,28 +3,28 @@ Welcome to the The-Other-Roles-GM-IA wiki!
 | Impostors                                                        | Crewmates                         | Neutral                                | Other     |
 | ---------------------------------------------------------------- | --------------------------------- | -------------------------------------- | --------- |
 | [Evil Mini](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mini)                                               | [Nice Mini]                | [Arsonist](#arsonist)                  | [GM](#gm) |
-| [Evil Guesser](#guesser)                                         | [Nice Guesser](#guesser)          | [Jester](#jester)                      |           |
-| [Bounty Hunter](#bounty-hunter)                                  | [Detective](#detective)           | [Jackal](#jackal)                      |           |
-| [Camouflager](#camouflager)                                      | [Engineer](#engineer)             | [Sidekick](#sidekick)                  |           |
-| [Cleaner](#cleaner)                                              | [Hacker](#hacker)                 | [Lover](#lovers)                       |           |
-| [Eraser](#eraser)                                                | [Lighter](#lighter)               | [Opportunist](#opportunist)            |           |
-| [Godfather (Mafia)](#mafia)                                      | [Mayor](#mayor)                   | [Vulture](#vulture)                    |           |
-| [Mafioso (Mafia)](#mafia)                                        | [Medic](#medic)                   | [Lawyer](#lawyer)                      |           |
-| [Janitor (Mafia)](#mafia)                                        | [Security Guard](#security-guard) | [Chain-Shifter](#shifter)              |           |
-| [Morphling](#morphling)                                          | [Seer](#seer)                     | [Plague Doctor](#plague-doctor)        |           |
-| [Trickster](#trickster)                                          | [Sheriff](#sheriff)               | [Fox & Immoralist](#fox)               |           |
-| [Vampire](#vampire)                                              | [Shifter](#shifter)               | [Cupid](#Cupid)                        |           |
-| [Warlock](#warlock)                                              | [Snitch](#snitch)                 | [Akujo](#Akujo)                        |           |
-| [Witch](#witch)                                                  | [Spy](#spy)                       | [Jekyll-and-Hyde](#Jekyll-and-Hyde)    |           |
-| [Ninja](#ninja)                                                  | [Nice Swapper](#swapper)          | [Puppeteer](#Puppeteer)                |           |
-| [Evil Swapper](#swapper)                                         | [Time Master](#time-master)       | [Moriarty](#Moriarty)                  |           |
-| [Serial Killer](#serial-killer)                                  | [Tracker](#tracker)               | [Schrodinger's Cat](#Schrodinger'sCat) |           |
-| [Neko-Kabocha](#neko-kabocha)                                    | [Bait](#bait)                     |                                        |           |
-| [Evil Watcher](#Watcher)                                         | [Madmate](#madmate)               |                                        |           |
-| [Flashlight](#Flashlight)                                        | [Medium](#medium)                 |                                        |           |
-| [KillerCreator & MadmateKiller](#Killer-Creator)                  | [Fortune Teller](#fortune-teller) |                                        |           |
-| [Evil Hacker](#Evil-Hacker)                                       | [Nice Watcher](#Watcher)          |                                        |           |
-| [Evil Tracker](#Evil-Tracker)                                     | [Task Master](#TaskMaster)        |                                        |           |
-| [Bomber](#Bomber)                                                | [Sherlock](#Sherlock)             |                                        |           |
-| [Trappper](#Trapper)                                             |                                   |                                        |           |
-| [Mimic](#Mimic)                                                  |                                   |                                        |           |
+| [Evil Guesser](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#guesser)                                         | [Nice Guesser](#guesser)          | [Jester](#jester)                      |           |
+| [Bounty Hunter](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#bounty-hunter)                                  | [Detective](#detective)           | [Jackal](#jackal)                      |           |
+| [Camouflager](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#camouflager)                                      | [Engineer](#engineer)             | [Sidekick](#sidekick)                  |           |
+| [Cleaner](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#cleaner)                                              | [Hacker](#hacker)                 | [Lover](#lovers)                       |           |
+| [Eraser](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#eraser)                                                | [Lighter](#lighter)               | [Opportunist](#opportunist)            |           |
+| [Godfather (Mafia)](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mafia)                                      | [Mayor](#mayor)                   | [Vulture](#vulture)                    |           |
+| [Mafioso (Mafia)](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mafia)                                        | [Medic](#medic)                   | [Lawyer](#lawyer)                      |           |
+| [Janitor (Mafia)](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mafia)                                        | [Security Guard](#security-guard) | [Chain-Shifter](#shifter)              |           |
+| [Morphling](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#morphling)                                          | [Seer](#seer)                     | [Plague Doctor](#plague-doctor)        |           |
+| [Trickster](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#trickster)                                          | [Sheriff](#sheriff)               | [Fox & Immoralist](#fox)               |           |
+| [Vampire](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#vampire)                                              | [Shifter](#shifter)               | [Cupid](#Cupid)                        |           |
+| [Warlock](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#warlock)                                              | [Snitch](#snitch)                 | [Akujo](#Akujo)                        |           |
+| [Witch](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#witch)                                                  | [Spy](#spy)                       | [Jekyll-and-Hyde](#Jekyll-and-Hyde)    |           |
+| [Ninja](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#ninja)                                                  | [Nice Swapper](#swapper)          | [Puppeteer](#Puppeteer)                |           |
+| [Evil Swapper](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#swapper)                                         | [Time Master](#time-master)       | [Moriarty](#Moriarty)                  |           |
+| [Serial Killer](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#serial-killer)                                  | [Tracker](#tracker)               | [Schrodinger's Cat](#Schrodinger'sCat) |           |
+| [Neko-Kabocha](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#neko-kabocha)                                    | [Bait](#bait)                     |                                        |           |
+| [Evil Watcher](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Watcher)                                         | [Madmate](#madmate)               |                                        |           |
+| [Flashlight](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Flashlight)                                        | [Medium](#medium)                 |                                        |           |
+| [KillerCreator & MadmateKiller](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Killer-Creator)                  | [Fortune Teller](#fortune-teller) |                                        |           |
+| [Evil Hacker](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Evil-Hacker)                                       | [Nice Watcher](#Watcher)          |                                        |           |
+| [Evil Tracker](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Evil-Tracker)                                     | [Task Master](#TaskMaster)        |                                        |           |
+| [Bomber](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Bomber)                                                | [Sherlock](#Sherlock)             |                                        |           |
+| [Trappper](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Trapper)                                             |                                   |                                        |           |
+| [Mimic](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Mimic)                                                  |                                   |                                        |           |
