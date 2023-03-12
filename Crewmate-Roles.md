@@ -32,6 +32,24 @@ Because of the vents the Engineer might not be able to start some tasks using th
 | Jackal and Sidekick See Vents Highlighted |      -      |
 -----------------------
 
+## Sheriff
+### **Team: Crewmates**
+The Sheriff has the ability to kill Impostors.
+If they try to kill a Crewmate, they die instead.
+
+**NOTE:**
+- If the Sheriff shoots the person the Medic shielded, the Sheriff and the shielded person **both remain unharmed**.
+- If the Sheriff shoots a Mini Impostor, the Sheriff dies if the Mini is still growing up. If it's 18, the Mini Impostor dies.
+
+### Game Options
+| Name                        |                   Description                   |
+| --------------------------- | :---------------------------------------------: |
+| Sheriff Spawn Chance        |                        -                        |
+| Sheriff Number of Shots     | The number of times the Sheriff is able to kill |
+| Sheriff Cooldown            |                        -                        |
+| Neutrals Can Die To Sheriff |                        -                        |
+-----------------------
+
 ## Detective
 ### **Team: Crewmates**
 The Detective can see footprints that other players leave behind.
