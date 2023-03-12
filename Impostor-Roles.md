@@ -1,3 +1,18 @@
+## Swapper
+### **Team: Crewmates or Impostor**
+During meetings the Swapper can exchange votes that two people get (i.e. all votes
+that player A got will be given to player B and vice versa).\
+Because of the Swapper's strength in meetings, they might not start emergency meetings
+and can't fix lights and comms.
+
+### Game Options
+| Name                               |                      Description                       |
+| ---------------------------------- | :----------------------------------------------------: |
+| Swapper Spawn Chance               |                           -                            |
+| Swapper can call emergency meeting | Option to disable the emergency button for the Swapper |
+| Swapper can only swap others       |   Sets whether the Swapper can swap themself or not    |
+-----------------------
+
 ## Guesser
 ### **Team: Crewmates or Impostors**
 The Guesser can be a Crewmate or an Impostor (depending on the settings).\
