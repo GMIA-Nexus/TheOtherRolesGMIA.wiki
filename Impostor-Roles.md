@@ -255,13 +255,13 @@ Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)
 
 The Neko-Kabocha is an Impostor capable of taking revenge on their killer. If killed by a Sheriff, Jackal, or other player, the killer will die alongside the Neko-Kabocha.
 
-### Evil Hacker
+## Evil Hacker
 ### **Team: Impostors**  
 Evil Hacker is an impostor who has two ability.
 1. He can see admin anywhere.
-2. He can creates Madmate from chosen player.
+2. He can create Madmate from chosen player.
 
-### Trapper
+## Trapper
 ### **Team: Impostors**  
 Trapper is an impostor role who has ability to set a trap.  
 Trapper can also make normal kill but it makes penalty time to Cooldown.  
@@ -275,7 +275,7 @@ Note
 1. If Trapper makes normal kill, trap will be disabled
 2. If next trap is set, first one will be disabled
 
-### Bomber
+## Bomber
 ### **Team: Impostors**  
 Bomber is 2 pair of impostor role who has bomb ability.  
 Both Bomber can plant bomb to player.  
@@ -287,14 +287,14 @@ If one bomb is explode, other one will be disabled.
 If one of bomber is dead, remain one becomes normal impostor.  
 (both dies if option is on)
 
-### Evil Tracker
+## Evil Tracker
 ### **Team: Impostors**  
 Evil tracker is an impostor role who has ability to track players.  
 Evil tracker can see arrows that point to other impostors and he can select one  player to track.  
 
 Evil tracker can see kill flash if other impostor kills.  (option)
 
-### Mimic
+## Mimic
 Mimic is a 2 pair of impostor role.  
 The Killer has ability to erase dead body and morph to killed player.  
 If Killer kills player, dead body is erased and Killer morph to killed player.  
