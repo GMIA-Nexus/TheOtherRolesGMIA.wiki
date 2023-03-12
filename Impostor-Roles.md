@@ -1,3 +1,7 @@
+## Watcher
+### **Team: Crewmate or Impostors**
+Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)  
+
 ## Swapper
 ### **Team: Crewmates or Impostor**
 During meetings the Swapper can exchange votes that two people get (i.e. all votes
