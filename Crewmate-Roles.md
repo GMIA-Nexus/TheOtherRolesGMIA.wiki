@@ -228,3 +228,57 @@ When the Snitch has one task left (configurable) the Snitch will be revealed to 
 | Use Different Arrow Color For Team Jackal               |      -      |
 | Snitch can't be guessed after finishing all their tasks |      -      |
 -----------------------
+
+## Bait
+### **Team: Crewmates**
+
+The Bait is a Crewmate that if killed, forces the killer to self report the body (you can configure a delay in the options).
+Additionally, the Bait can see if someone is inside a vent (depending on the options the exact vent gets
+an outline or all vents do).
+
+### Game Options
+| Name                         |                                                                             Description                                                                              |
+| ---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Bait Spawn Chance            |                                                                                  -                                                                                   |
+| Bait Highlight All Vents     | If set to true, all vents will be highlighted if a player is inside of one of them. If set to false, only the vents where players are siting in will be highlighted. |
+| Bait Report Delay            |                                                                                  -                                                                                   |
+| Warn The Killer With A Flash |                                                                                  -                                                                                     
+
+## Medium
+### **Team: Crewmates**
+
+The medium is a crewmate who can ask the souls of dead players for information. Like the Seer, it sees the places where the players have died (after the next meeting) and can question them. It then gets random information about the soul or the killer in the chat. The souls only stay for one round, i.e. until the next meeting. Depending on the options, the souls can only be questioned once and then disappear.
+During the meetings you can see, whether a player wears a darker or a lighter color, represented by (D) or (L) in the names.
+
+Questions:
+What is your Role?
+What is your killer's color type?
+When did you die?
+What is your killers role? (mini excluded)
+
+### Game Options
+| Name                                         |                             Description                              |
+| -------------------------------------------- | :------------------------------------------------------------------: |
+| Medium Spawn Chance                          |                                  -                                   |
+| Medium Cooldown                              |                                  -                                   |
+| Medium Duration                              |                 The time it takes to question a soul                 |
+| Medium Each Soul Can Only Be Questioned Once | If set to true, souls can only be questioned once and then disappear |
+-----------------------
+
+## Fortune Teller
+### **Team: Crewmate**
+
+Created by [haoming37](https://github.com/haoming37)
+
+The Fortune Teller is a Crewmate with the power to divine a single player's role. They start out believing themselves to be an ordinary Crewmate, only awakening to their powers after completing a designated number of tasks.
+
+## Watcher
+### **Team: Crewmate or Impostors**
+Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)  
+
+## TaskMaster  
+Original Idea by [miru-y](https://github.com/miru-y)  
+Task Master is a Crewmate that has special tasks.  
+When all the tasks are completed, this player turns into a Task Master.  
+When all the extra tasks are finished, the Crewmates will win.  
+Note: The victory won't be triggered if the Task Master is dead.  
