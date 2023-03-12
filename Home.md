@@ -22,9 +22,9 @@ Welcome to the The-Other-Roles-GM-IA wiki!
 | [Neko-Kabocha](#neko-kabocha)                                    | [Bait](#bait)                     |                                        |           |
 | [Evil Watcher](#Watcher)                                         | [Madmate](#madmate)               |                                        |           |
 | [Flashlight](#Flashlight)                                        | [Medium](#medium)                 |                                        |           |
-| [KillerCreator & MadmateKiller](#Killer Creator)                  | [Fortune Teller](#fortune-teller) |                                        |           |
-| [Evil Hacker](#Evil Hacker)                                       | [Nice Watcher](#Watcher)          |                                        |           |
-| [Evil Tracker](#Evil Tracker)                                     | [Task Master](#TaskMaster)        |                                        |           |
+| [KillerCreator & MadmateKiller](#KillerCreator)                  | [Fortune Teller](#fortune-teller) |                                        |           |
+| [Evil Hacker](#EvilHacker)                                       | [Nice Watcher](#Watcher)          |                                        |           |
+| [Evil Tracker](#EvilTracker)                                     | [Task Master](#TaskMaster)        |                                        |           |
 | [Bomber](#Bomber)                                                | [Sherlock](#Sherlock)             |                                        |           |
 | [Trappper](#Trapper)                                             |                                   |                                        |           |
 | [Mimic](#Mimic)                                                  |                                   |                                        |           |
