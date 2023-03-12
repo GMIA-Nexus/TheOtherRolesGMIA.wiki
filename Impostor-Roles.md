@@ -254,3 +254,81 @@ The Serial Killer is an Impostor that has a reduced kill cooldown at the cost of
 Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)
 
 The Neko-Kabocha is an Impostor capable of taking revenge on their killer. If killed by a Sheriff, Jackal, or other player, the killer will die alongside the Neko-Kabocha.
+
+### Evil Hacker
+Evil Hacker is an impostor who has two ability.
+1. He can see admin anywhere.
+2. He can creates Madmate from chosen player.
+
+### Trapper
+Trapper is an impostor role who has ability to set a trap.  
+Trapper can also make normal kill but it makes penalty time to Cooldown.  
+When Trapper set trap, it makes sounds and trap becomes visible for few secs.  
+If player get caught by trap, trap will starts countdown to kill.  
+After certain time, player will be killed with sound.  
+If other player contact to trapped player, trap will be disabled.  
+If trapper kills trapped player directly, trapper get bonus Cooldown time.  
+
+Note
+1. If Trapper makes normal kill, trap will be disabled
+2. If next trap is set, first one will be disabled
+
+### Bomber
+Bomber is 2 pair of impostor role who has bomb ability.  
+Both Bomber can plant bomb to player.  
+If both bomber plant bomb, they will have arrows to each other.  
+After that if both bomber stay together, explosive button will be available.  
+One of bomber use explosive button, the target get killed by bomb.  
+If one bomb is explode, other one will be disabled.  
+
+If one of bomber is dead, remain one becomes normal impostor.  
+(both dies if option is on)
+
+### Evil Tracker
+Evil tracker is an impostor role who has ability to track players.  
+Evil tracker can see arrows that point to other impostors and he can select one  player to track.  
+
+Evil tracker can see kill flash if other impostor kills.  (option)
+
+### Mimic
+Mimic is a 2 pair of impostor role.  
+The Killer has ability to erase dead body and morph to killed player.  
+If Killer kills player, dead body is erased and Killer morph to killed player.  
+(Killer cant cancel morph until meeting is called)  
+Killer can see arrow to Assistant. if color is white, assistant is morphing to you  
+
+The Assistant  does not have ability to kill Crewmate, but has ability to fake partner's ability.  
+1. The Assistant can see Flash if Killer kills.
+2. The Assistant has portable admin.
+3. The Assistant can see arrow to killer.
+4. The Assistant can morph to killer.  
+
+## Flashlight  
+Original Idea by [eDonners](https://github.com/eDonnes124)  
+The Flashlight is An Impostor with a special bomb ability.  
+This bomb ability makes everyone except for the Impostors and other players outside this range blind.  
+The cooldown of the Flashlight will be added after using this skill.  
+The Impostors can all see the blinded players since their names would be black.(optional)  
+| Options | Notes |  
+|------------------------------|----------------------------------------------------------|  
+| Flash Cooldown ||  
+| Flash Duration ||  
+| Name Is Black | Impostors see those players who are affected by the bomb |  
+| Cooldown after Bomb | The Cooldown added after the bomb |
+| Flashlight Kill Cooldown ||  
+
+## Killer Creator  
+Original Idea by [miru-y](https://github.com/miru-y)  
+This is an Impostor roles that allows for a one-time nomination of "Madmate Killer" from among the Crewmates.
+"Madmate Killer" is promoted to Impostor upon the death of "Killer Creator".
+*If the "Madmate Killer" becomes a "Madmate Killer", all tasks are treated as completed.
+*If the Impostor team wins with the "Killer Creator" still alive, the "Madmate Killer" will not win.  
+*If the Killer Creator has created a Madmate Killer, the Killer Creator cannot kill.  
+| Options | Notes |  
+|-----------------------------|----------------------------------------|  
+| Madmate Killer Can Die to Sheriff ||  
+| Madmate Killer Can Vent ||  
+| Madmate Killer Knows Impostors when Tasks Finished | The Madmate Killer Knows who the Impostors are when the tasks are completed |  
+|Madmate Killer Can Fix Comms ||  
+|Madmate Killer Can Fix Lights ||  
+|Madmate Killer Has Impostor Vision ||  
