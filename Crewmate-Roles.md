@@ -276,7 +276,8 @@ The Fortune Teller is a Crewmate with the power to divine a single player's role
 ### **Team: Crewmate or Impostors**
 Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)  
 
-## TaskMaster  
+## Task Master  
+### **Team: Crewmate**
 Original Idea by [miru-y](https://github.com/miru-y)  
 Task Master is a Crewmate that has special tasks.  
 When all the tasks are completed, this player turns into a Task Master.  
