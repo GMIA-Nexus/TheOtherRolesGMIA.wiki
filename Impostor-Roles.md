@@ -256,31 +256,6 @@ Depending on the options, there'll be an arrow pointing towards the current targ
 
 -----------------------
 
-
-## Madmate
-### **Team: Impostor**
-TheOtherRoles implementation by [tomarai](https://github.com/tomarai)
-
-The Madmate is a crewmate that works to support the impostors.
-The concepted originally comes from Are You a Werewolf?, and the name for this role is taken from [au.libhalt.net's mod](https://au.libhalt.net/#madmate) (Japanese only).
-
-1. Functionally, the Madmate is a crewmate role.
-2. If the Impostors win, the Madmate wins as well.
-3. The Madmate doesn't know who the Impostors are, and vice versa.
-4. The Madmate doesn't have tasks.
-5. The Madmate cannot fix lights.
-
-### Game Options
-| Name                        |                      Description                       |
-| --------------------------- | :----------------------------------------------------: |
-| Madmate Spawn Chance        |                           -                            |
-| Madmate Can Die To Sheriff  |         Allows the Sheriff to kill the Madmate         |
-| Madmate Can Enter Vents     |         Allow the Madmate to enter/exit vents          |
-| Madmate Has Impostor Vision | Give the Madmate the same vision as the Impostors have |
-| Madmate Can Sabotage        |             Allow the Madmate to sabotage              |
-| Madmate Can Fix Comm        |             Allow the Madmate to fix comms             |
------------------------
-
 ## Witch
 ### **Team: Impostors**
 The Witch is an Impostor who has the ability to cast a spell on other players.\
