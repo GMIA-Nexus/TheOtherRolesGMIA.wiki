@@ -1,4 +1,5 @@
 ## Cupid  
+### **Team: Neutral**
 Original Idea by [haoming37](https://github.com/haoming37)  
 The Cupid is a Neutral role that can make two player Lovers. 
 If one of the Lovers dies, all of them dies. 
@@ -6,6 +7,7 @@ The Cupid can use his life to protect one of the Lovers.
 This means that if a player tries to kill the protected Lovers, the victim himself will not notice, but the Cupid will suicide.  
 
 ## Akujo  
+### **Team: Neutral**
 Original Idea by [haoming37](https://github.com/haoming37)  
 The Akujo is a Neutral role that can create a Backup and a True Love.  
 He will become lovers with the True Love, and it works like a normal Lovers.  
@@ -13,6 +15,7 @@ If the True Love dies, the Akujo also dies. However, if the Backup dies, nothing
 The Akujo knows the roles of the True Love and the Backup (Optional).  
 
 ## Jekyll-and-Hyde
+### **Team: Neutral**
 Original Idea by [haoming37](https://github.com/haoming37)  
 The Jekyll-and-Hyde is a Neutral Role that has two characteristics.  
 The Hyde is a characteristic that cannot kill and can be killed by any existing killer.  
@@ -21,19 +24,21 @@ The Jekyll and Hyde swaps when a player is killed.
 eg: Jekyll-and-Hyde kills a player, turns into a Hyde that cannot kill.  
 
 ## Moriarty
+### **Team: Neutral**
 Original Idea by [haoming37](https://github.com/haoming37)  
 The Moriarty is a Neutral killer like the Jackal.  
 The Moriarty can brainwash a player and make it kill another player.  
 Once the Moriarty kills a limited amount of players, it wins alone.  
 Note: The Moriarty can kill itself.  
 
-## Schrodinger'sCat
+## Schrodinger's Cat
+### **Team: Neutral**
 Schrodinger's Cat is a neutral role has no win condition in the beginning  
 He can get win condition when he get killed.  
 He will join the team that killer is belonging and get revive.  
 
-He become Crewmate when exiled  
-(becom random team if option is on)  
+He becomes Crewmate when exiled  
+(becomes random team if option is on)  
 
 He gets ability, according to joining team
 
@@ -42,6 +47,7 @@ He gets ability, according to joining team
 - Crewmate: no ability, no tasks  
 
 ## Puppeteer
+### **Team: Neutral**
 Puppeteer is neutral role has unique win condition.  
 He gets enough points that set in settings to win.  
 
