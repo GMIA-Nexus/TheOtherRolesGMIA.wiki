@@ -2,7 +2,7 @@ Welcome to the The-Other-Roles-GM-IA wiki!
 # Roles List  
 | Impostors                                                        | Crewmates                         | Neutral                                | Other     |
 | ---------------------------------------------------------------- | --------------------------------- | -------------------------------------- | --------- |
-| [Evil Mini](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mini)                                               | [Nice Mini]                | [Arsonist](#arsonist)                  | [GM](#gm) |
+| [Evil Mini](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#mini)                                               | [Nice Mini](#mini)                | [Arsonist](#arsonist)                  | [GM](#gm) |
 | [Evil Guesser](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#guesser)                                         | [Nice Guesser](#guesser)          | [Jester](#jester)                      |           |
 | [Bounty Hunter](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#bounty-hunter)                                  | [Detective](#detective)           | [Jackal](#jackal)                      |           |
 | [Camouflager](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#camouflager)                                      | [Engineer](#engineer)             | [Sidekick](#sidekick)                  |           |
