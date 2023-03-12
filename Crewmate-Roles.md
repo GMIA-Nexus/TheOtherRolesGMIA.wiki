@@ -125,6 +125,10 @@ The Detective's other feature shows when they report a corpse: they receive clue
 | Time Where Detective Reports Will Have Color Type |    The amount of time that the Detective will have to report the body since death to get the killer's color type.     |
 -----------------------
 
+## Sherlock
+The Sherlock is a Crewmate that can investigate a specific kill during a limited amount of time.  
+It needs to recharge by doing tasks.
+
 ## Lighter
 ### **Team: Crewmates**
 The Lighter can turn on their Lighter every now and then, which increases their vision by a customizable amount.
