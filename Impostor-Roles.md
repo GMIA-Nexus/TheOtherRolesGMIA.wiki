@@ -256,11 +256,13 @@ Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)
 The Neko-Kabocha is an Impostor capable of taking revenge on their killer. If killed by a Sheriff, Jackal, or other player, the killer will die alongside the Neko-Kabocha.
 
 ### Evil Hacker
+### **Team: Impostors**  
 Evil Hacker is an impostor who has two ability.
 1. He can see admin anywhere.
 2. He can creates Madmate from chosen player.
 
 ### Trapper
+### **Team: Impostors**  
 Trapper is an impostor role who has ability to set a trap.  
 Trapper can also make normal kill but it makes penalty time to Cooldown.  
 When Trapper set trap, it makes sounds and trap becomes visible for few secs.  
@@ -274,6 +276,7 @@ Note
 2. If next trap is set, first one will be disabled
 
 ### Bomber
+### **Team: Impostors**  
 Bomber is 2 pair of impostor role who has bomb ability.  
 Both Bomber can plant bomb to player.  
 If both bomber plant bomb, they will have arrows to each other.  
@@ -285,6 +288,7 @@ If one of bomber is dead, remain one becomes normal impostor.
 (both dies if option is on)
 
 ### Evil Tracker
+### **Team: Impostors**  
 Evil tracker is an impostor role who has ability to track players.  
 Evil tracker can see arrows that point to other impostors and he can select one  player to track.  
 
@@ -304,6 +308,7 @@ The Assistant  does not have ability to kill Crewmate, but has ability to fake p
 4. The Assistant can morph to killer.  
 
 ## Flashlight  
+### **Team: Impostors**  
 Original Idea by [eDonners](https://github.com/eDonnes124)  
 The Flashlight is An Impostor with a special bomb ability.  
 This bomb ability makes everyone except for the Impostors and other players outside this range blind.  
@@ -318,6 +323,7 @@ The Impostors can all see the blinded players since their names would be black.(
 | Flashlight Kill Cooldown ||  
 
 ## Killer Creator  
+### **Team: Impostors**  
 Original Idea by [miru-y](https://github.com/miru-y)  
 This is an Impostor roles that allows for a one-time nomination of "Madmate Killer" from among the Crewmates.
 "Madmate Killer" is promoted to Impostor upon the death of "Killer Creator".
