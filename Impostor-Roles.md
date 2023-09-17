@@ -339,7 +339,13 @@ If one of bomber is dead, remain one becomes normal impostor.
 Evil tracker is an impostor role who has ability to track players.  
 Evil tracker can see arrows that point to other impostors and he can select one  player to track.  
 
-Evil tracker can see kill flash if other impostor kills.  (option)
+Evil tracker can see kill flash if other impostor kills.  (optional)  
+In addition, depending on the options, the Evil Tracker is also capable of seeing the position of the targets'  
+as well as its Impostor mates'.  
+The Evil Tracker may also select a target during the meeting.  
+  
+The Evil Tracker can track players during meeting by pressing the button
+![9e52bea5dc251fe03a1b459ca05ca16](https://github.com/dabao40/TheOtherRolesGMIA/assets/73883362/249ba43b-c9bb-409b-bf55-83011c7f44ae)
 
 ## Mimic
 Mimic is a 2 pair of impostor role.  
