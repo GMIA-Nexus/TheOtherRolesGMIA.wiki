@@ -359,6 +359,9 @@ The Assistant  does not have ability to kill Crewmate, but has ability to fake p
 2. The Assistant has portable admin.
 3. The Assistant can see arrow to killer.
 4. The Assistant can morph to killer.  
+  
+A short video below shows how the Mimic(Assistant) morphs into the Mimic(Killer).  
+
 
 ## Flashlight  
 ### **Team: Impostors**  
