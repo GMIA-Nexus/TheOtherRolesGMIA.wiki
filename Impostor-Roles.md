@@ -300,7 +300,13 @@ The Serial Killer is an Impostor that has a reduced kill cooldown at the cost of
 ### **Team: Impostors**
 Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)
 
-The Neko-Kabocha is an Impostor capable of taking revenge on their killer. If killed by a Sheriff, Jackal, or other player, the killer will die alongside the Neko-Kabocha.
+The Neko-Kabocha is an Impostor capable of taking revenge on their killer. If killed by a Sheriff, Jackal, or other player, the killer will die alongside the Neko-Kabocha.  
+  
+A video that shows how the murderer will die alongside with the Neko-Kabocha is shown below.  
+
+https://github.com/dabao40/TheOtherRolesGMIA/assets/73883362/5dc408a2-3ebf-40c6-a13a-9be3a7e49e64
+
+
 
 ## Evil Hacker
 ### **Team: Impostors**  
