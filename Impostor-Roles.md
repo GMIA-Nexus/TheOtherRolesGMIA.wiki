@@ -1,6 +1,17 @@
 ## Watcher
 ### **Team: Crewmate or Impostors**
 Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)  
+The Watcher is capable of seeing everyone's vote.  
+Depending on the options, the Watcher can also see the Guessers' guesses.  
+
+### Game Options
+| Name                               |                      Description                       |
+| -------------------------------------- | :----------------------------------------------------: |
+| Watcher Spawn Chance                   |                           -                            |
+| Chance That The Watcher Is An Impostor |                           -                            |
+| Watcher Can See Guesses                |   Sets whether the Watcher can see guesses or not      |
+| Both Watcher Spawn Chance              |                           -                            |
+-----------------------
 
 ## Swapper
 ### **Team: Crewmates or Impostor**
@@ -11,10 +22,11 @@ and can't fix lights and comms.
 
 ### Game Options
 | Name                               |                      Description                       |
-| ---------------------------------- | :----------------------------------------------------: |
-| Swapper Spawn Chance               |                           -                            |
-| Swapper can call emergency meeting | Option to disable the emergency button for the Swapper |
-| Swapper can only swap others       |   Sets whether the Swapper can swap themself or not    |
+| --------------------------------------- | :----------------------------------------------------: |
+| Swapper Spawn Chance                    |                           -                            |
+| Chance That The Swapper Is An Impostor  |                           -                            |
+| Swapper can call emergency meeting      | Option to disable the emergency button for the Swapper |
+| Swapper can only swap others            |   Sets whether the Swapper can swap themself or not    |
 -----------------------
 
 ## Guesser
@@ -28,7 +40,6 @@ Depending on the options, the Guesser can't guess the shielded player and depend
 \
 **NOTE:**
 - If a player gets shot, you'll get back your votes
-- You can't guess the role **Nice Mini** for obvious reasons
 - You can't guess the role **Lover**, you'll have to guess the primary role of one of the Lovers, to kill both of them
 - Jester wins won't be triggered, if the Guesser shoots the Jester before the Jester gets voted out
 
@@ -44,30 +55,6 @@ Depending on the options, the Guesser can't guess the shielded player and depend
 | Evil Guesser Can Guess The Spy                  |      -      |
 | Both Guesser Spawn Rate                         |      -      |
 | Guesser Can't Guess Snitch When Tasks Completed |      -      |
------------------------
-
-## Mini
-### **Team: Crewmates or Impostors**
-The Mini can be a Crewmate (67% chance) or an Impostor (33% chance).\
-The Mini's character is smaller and hence visible to everyone in the game.\
-The Mini cannot be killed until it turns 18 years old, however it can be voted out.\
-**Impostor Mini:**
-  - While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
-  - If it gets thrown out of the ship, everything is fine.
-
-**Crewmate Mini:**
-  - The Crewmate Mini aims to play out the strength its invincibility in the early game.
-  - If it gets thrown out of the ship before it turns 18, everyone loses. So think twice before you vote out a Mini.
-
-**NOTE:**
-- If the Sheriff tries to kill the Mini before it's fully grown, they die, no matter if the Mini is a Crewmate or Impostor
-- The Sheriff can kill the Impostor Mini, but only if it's fully grown up
-
-### Game Options
-| Name              |       Description        |
-| ----------------- | :----------------------: |
-| Mini Spawn Chance |            -             |
-| Mini              | Mini Growing Up Duration |
 -----------------------
 
 ## Mafia
@@ -288,7 +275,9 @@ Depending on the options you can choose whether voting the Witch out will save a
 Created by [Virtual_Dusk](https://twitter.com/Virtual_Dusk)
 Original Idea by [うるさくてすみま船](https://twitter.com/nakanocchi2)
 
-The Ninja is an Impostor that can turn invisible. While stealthed, the Ninja moves faster than a normal Crewmate, and kills don't cause them to warp. However, using their stealth ability increases their kill cooldown--a penalty for killing while invisible, and a short penalty applied after unstealthing.
+The Ninja is an Impostor that can turn invisible.  
+While stealthed, the Ninja moves faster than a normal Crewmate, and kills don't cause them to warp.  
+However, using their stealth ability increases their kill cooldown--a penalty for killing while invisible, and a short penalty applied after unstealthing.
 
 ## Serial Killer
 ### **Team: Impostors**
@@ -311,22 +300,17 @@ https://github.com/dabao40/TheOtherRolesGMIA/assets/73883362/5dc408a2-3ebf-40c6-
 ## Evil Hacker
 ### **Team: Impostors**  
 Evil Hacker is an impostor who has two ability.
-1. He can see admin anywhere.
-2. He can create Madmate from chosen player.
+The Evil Hacker is capable of having a portable admin.  
+They can also create a Madmate depending on the options.  
+They may also see the statuses of the doors (if the door is closed, a cross mark will be placed in front of the door in the sabotage layout).  
 
 ## Trapper
 ### **Team: Impostors**  
-Trapper is an impostor role who has ability to set a trap.  
-Trapper can also make normal kill but it makes penalty time to Cooldown.  
-When Trapper set trap, it makes sounds and trap becomes visible for few secs.  
-If player get caught by trap, trap will starts countdown to kill.  
-After certain time, player will be killed with sound.  
-If other player contact to trapped player, trap will be disabled.  
-If trapper kills trapped player directly, trapper get bonus Cooldown time.  
-
-Note
-1. If Trapper makes normal kill, trap will be disabled
-2. If next trap is set, first one will be disabled
+The Trapper is an Impostor who is capable of placing several traps.  
+Once placed, the trap will be activated after a specific amount of time.  
+After that time, if a player gets too close to that trap, the player will therefore get stuck.  
+After another configurable amount of time, the trapped player dies if no one has come to rescue him.  
+Everyone in a specific range will hear the sound of a trapped player being killed.
 
 ## Bomber
 ### **Team: Impostors**  
@@ -354,49 +338,12 @@ The Evil Tracker can track players during meeting by pressing the button
 ![9e52bea5dc251fe03a1b459ca05ca16](https://github.com/dabao40/TheOtherRolesGMIA/assets/73883362/249ba43b-c9bb-409b-bf55-83011c7f44ae)
 
 ## Mimic
-Mimic is a 2 pair of impostor role.  
-The Killer has ability to erase dead body and morph to killed player.  
-If Killer kills player, dead body is erased and Killer morph to killed player.  
-(Killer cant cancel morph until meeting is called)  
-Killer can see arrow to Assistant. if color is white, assistant is morphing to you  
+The Mimic is a pair of Impostors.  
+The Killer has the ability to kill players and erase the dead body automatically.  
+The Killer will also morph into the victim's costume.  
 
-The Assistant  does not have ability to kill Crewmate, but has ability to fake partner's ability.  
-1. The Assistant can see Flash if Killer kills.
+The Assistant does not have ability to kill Crewmate, but has ability to fake partner's identity.  
+1. The Assistantis capable of seeing the death flash if the killer has performed a kill
 2. The Assistant has portable admin.
-3. The Assistant can see arrow to killer.
+3. The Assistant can see arrow pointing towards the killer.
 4. The Assistant can morph to killer.  
-  
-A short video below shows how the Mimic(Assistant) morphs into the Mimic(Killer).  
-
-
-## Flashlight  
-### **Team: Impostors**  
-Original Idea by [eDonners](https://github.com/eDonnes124)  
-The Flashlight is An Impostor with a special bomb ability.  
-This bomb ability makes everyone except for the Impostors and other players outside this range blind.  
-The cooldown of the Flashlight will be added after using this skill.  
-The Impostors can all see the blinded players since their names would be black.(optional)  
-| Options | Notes |  
-|------------------------------|----------------------------------------------------------|  
-| Flash Cooldown ||  
-| Flash Duration ||  
-| Name Is Black | Impostors see those players who are affected by the bomb |  
-| Cooldown after Bomb | The Cooldown added after the bomb |
-| Flashlight Kill Cooldown ||  
-
-## Killer Creator  
-### **Team: Impostors**  
-Original Idea by [miru-y](https://github.com/miru-y)  
-This is an Impostor roles that allows for a one-time nomination of "Madmate Killer" from among the Crewmates.
-"Madmate Killer" is promoted to Impostor upon the death of "Killer Creator".
-*If the "Madmate Killer" becomes a "Madmate Killer", all tasks are treated as completed.
-*If the Impostor team wins with the "Killer Creator" still alive, the "Madmate Killer" will not win.  
-*If the Killer Creator has created a Madmate Killer, the Killer Creator cannot kill.  
-| Options | Notes |  
-|-----------------------------|----------------------------------------|  
-| Madmate Killer Can Die to Sheriff ||  
-| Madmate Killer Can Vent ||  
-| Madmate Killer Knows Impostors when Tasks Finished | The Madmate Killer Knows who the Impostors are when the tasks are completed |  
-|Madmate Killer Can Fix Comms ||  
-|Madmate Killer Can Fix Lights ||  
-|Madmate Killer Has Impostor Vision ||  
