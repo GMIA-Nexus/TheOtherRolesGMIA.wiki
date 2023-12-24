@@ -67,7 +67,7 @@ If they try to kill a Crewmate, they die instead.
 
 **NOTE:**
 - If the Sheriff shoots the person the Medic shielded, the Sheriff and the shielded person **both remain unharmed**.
-- If the Sheriff shoots a Mini Impostor, the Sheriff dies if the Mini is still growing up. If it's 18, the Mini Impostor dies.
+- The Impostors/Jackals cannot win, if the Sheriff is still alive (Mad Sheriff excluded).  
 
 ### Game Options
 | Name                        |                   Description                   |
@@ -152,8 +152,9 @@ The Mayor is also capable of choosing whether to vote twice during a meeting or 
 
 ### Game Options
 | Name               | Description |
-| ------------------ | :---------: |
+| ------------------------------- | :---------: |
 | Mayor Spawn Chance |      -      |
+| Mayor Can See Vote Colors| - |
 -----------------------
 
 ## Hacker
