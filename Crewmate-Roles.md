@@ -9,7 +9,6 @@ Depending on the options, the Guesser can't guess the shielded player and depend
 \
 **NOTE:**
 - If a player gets shot, you'll get back your votes
-- You can't guess the role **Nice Mini** for obvious reasons
 - You can't guess the role **Lover**, you'll have to guess the primary role of one of the Lovers, to kill both of them
 - Jester wins won't be triggered, if the Guesser shoots the Jester before the Jester gets voted out
 
@@ -25,30 +24,6 @@ Depending on the options, the Guesser can't guess the shielded player and depend
 | Evil Guesser Can Guess The Spy                  |      -      |
 | Both Guesser Spawn Rate                         |      -      |
 | Guesser Can't Guess Snitch When Tasks Completed |      -      |
------------------------
-
-## Mini
-### **Team: Crewmates or Impostors**
-The Mini can be a Crewmate (67% chance) or an Impostor (33% chance).\
-The Mini's character is smaller and hence visible to everyone in the game.\
-The Mini cannot be killed until it turns 18 years old, however it can be voted out.\
-**Impostor Mini:**
-  - While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
-  - If it gets thrown out of the ship, everything is fine.
-
-**Crewmate Mini:**
-  - The Crewmate Mini aims to play out the strength its invincibility in the early game.
-  - If it gets thrown out of the ship before it turns 18, everyone loses. So think twice before you vote out a Mini.
-
-**NOTE:**
-- If the Sheriff tries to kill the Mini before it's fully grown, they die, no matter if the Mini is a Crewmate or Impostor
-- The Sheriff can kill the Impostor Mini, but only if it's fully grown up
-
-### Game Options
-| Name              |       Description        |
-| ----------------- | :----------------------: |
-| Mini Spawn Chance |            -             |
-| Mini              | Mini Growing Up Duration |
 -----------------------
 
 ## Seer
@@ -144,30 +119,6 @@ The Lighter can turn on their Lighter every now and then, which increases their 
 | Lighter Duration                  |                                       -                                        |
 -----------------------
 
-## Madmate
-### **Team: Crewmate**
-TheOtherRoles implementation by [tomarai](https://github.com/tomarai)
-
-The Madmate is a crewmate that works to support the impostors.
-The concepted originally comes from Are You a Werewolf?, and the name for this role is taken from [au.libhalt.net's mod](https://au.libhalt.net/#madmate) (Japanese only).
-
-1. Functionally, the Madmate is a crewmate role.
-2. If the Impostors win, the Madmate wins as well.
-3. The Madmate doesn't know who the Impostors are, and vice versa.
-4. The Madmate doesn't have tasks.
-5. The Madmate cannot fix lights.
-
-### Game Options
-| Name                        |                      Description                       |
-| --------------------------- | :----------------------------------------------------: |
-| Madmate Spawn Chance        |                           -                            |
-| Madmate Can Die To Sheriff  |         Allows the Sheriff to kill the Madmate         |
-| Madmate Can Enter Vents     |         Allow the Madmate to enter/exit vents          |
-| Madmate Has Impostor Vision | Give the Madmate the same vision as the Impostors have |
-| Madmate Can Sabotage        |             Allow the Madmate to sabotage              |
-| Madmate Can Fix Comm        |             Allow the Madmate to fix comms             |
------------------------
-
 ## Medic
 ### **Team: Crewmates**
 The Medic can shield (highlighted by an outline around the player) one player per game, which makes the player unkillable.\
@@ -196,7 +147,8 @@ The Medic's other feature shows when they report a corpse: they will see how lon
 ## Mayor
 ### **Team: Crewmates**
 The Mayor leads the Crewmates by having a vote that counts twice.\
-The Mayor can always use their meeting, even if the maximum number of meetings was reached.
+The Mayor can always use their meeting, even if the maximum number of meetings was reached.  
+The Mayor is also capable of choosing whether to vote twice during a meeting or not depending on the options.
 
 ### Game Options
 | Name               | Description |
@@ -350,12 +302,6 @@ an outline or all vents do).
 The medium is a crewmate who can ask the souls of dead players for information. Like the Seer, it sees the places where the players have died (after the next meeting) and can question them. It then gets random information about the soul or the killer in the chat. The souls only stay for one round, i.e. until the next meeting. Depending on the options, the souls can only be questioned once and then disappear.
 During the meetings you can see, whether a player wears a darker or a lighter color, represented by (D) or (L) in the names.
 
-Questions:
-What is your Role?
-What is your killer's color type?
-When did you die?
-What is your killers role? (mini excluded)
-
 ### Game Options
 | Name                                         |                             Description                              |
 | -------------------------------------------- | :------------------------------------------------------------------: |
@@ -383,3 +329,19 @@ Task Master is a Crewmate that has special tasks.
 When all the tasks are completed, this player turns into a Task Master.  
 When all the extra tasks are finished, the Crewmates will win.  
 Note: The victory won't be triggered if the Task Master is dead.  
+
+## Veteran
+### **Team: Crewmates**  
+The Veteran is a Crewmate role who aims to kill the Impostors by using the ability "Alert".  
+When the ability is still active, any non-Crewmate role who tries to interact with the Veteran will be killed by the Veteran instantly.
+
+Notify: 1.The Veteran only has a limited amount of alerts.  
+2. Only the non-Crewmates will be affected, meaning that a Madmate who tries to interact with the Veteran will remain unharmed.  
+3. The Veteran will not kill the Trapper if the former has fallen into a trap.  
+
+## Sprinter
+### **Team: Crewmates**
+The Sprinter is a Crewmate role with the ability to sprint for a short while.  
+While the Sprinter activates its skill, the Sprinter will turn invisible and that no one except for the dead players and itself will be able to see the Sprinter.  
+The Sprinter, unlike the Ninja, won't get a speed bonus and cannot be targeted while sprinting.  
+The Sprinter can deactivate its skill by pressing the button again.  
