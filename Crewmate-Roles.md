@@ -26,6 +26,18 @@ Depending on the options, the Guesser can't guess the shielded player and depend
 | Guesser Can't Guess Snitch When Tasks Completed |      -      |
 -----------------------
 
+## Yasuna
+### **Team: Crewmates or Impostors**
+The Yasuna is capable of voting someone out automatically regardless of the other votes.  
+The Yasuna only has a specific amount of special votes, and should be used properly.  
+### Game Options
+| Name               | Description |
+| ----------------------------------------------- | :---------: |
+| Yasuna Spawn Chance |      -      |
+| Chance That The Yasuna Is An Impostor   |      -      |
+| Use Specific Message To Indicate Special Vote   |      -      |
+-----------------------
+
 ## Seer
 ### **Team: Crewmates**
 The Seer has two abilities (one can activate one of them or both in the options).
