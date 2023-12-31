@@ -18,10 +18,10 @@ The Akujo knows the roles of the True Love and the Backup (Optional).
 ### **Team: Neutral**
 Original Idea by [haoming37](https://github.com/haoming37)  
 The Jekyll-and-Hyde is a Neutral Role that has two characteristics.  
-The Hyde is a characteristic that cannot kill and can be killed by any existing killer.  
-The Jekyll characteristic can kill and will commit suicide after 40 seconds.  
+The Jekyll is a characteristic that cannot kill and can be killed by any existing killer.  
+The Hyde characteristic can kill and will commit suicide after 40 seconds.  
 The Jekyll and Hyde swaps when a player is killed.  
-eg: Jekyll-and-Hyde kills a player, turns into a Hyde that cannot kill.  
+eg: Jekyll-and-Hyde kills a player, turns into a Jekyll that cannot kill.  
 
 ## Moriarty
 ### **Team: Neutral**
