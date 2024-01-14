@@ -115,7 +115,10 @@ The Detective's other feature shows when they report a corpse: they receive clue
 ## Sherlock
 ### **Team: Crewmates**
 The Sherlock is a Crewmate that can investigate a specific kill during a limited amount of time.  
-It needs to recharge by doing tasks.
+It needs to recharge by doing tasks.  
+The Sherlock is also capable of seeing the kill timers of the Impostors.  
+The kill timer will be displayed on top of a watch button which is always unclickable.  
+**NOTE**: The investigate message goes like this: xx(target name) has been killed by yy(role name).  
 
 ## Lighter
 ### **Team: Crewmates**
