@@ -31,38 +31,6 @@ The Moriarty can brainwash a player and make it kill another player.
 Once the Moriarty kills a limited amount of players, it wins alone.  
 Note: The Moriarty can kill itself.  
 
-## Schrodinger's Cat
-### **Team: Neutral**
-Schrodinger's Cat is a neutral role has no win condition in the beginning  
-He can get win condition when he get killed.  
-He will join the team that killer is belonging and get revive.  
-
-He becomes Crewmate when exiled  
-(becomes random team if option is on)  
-
-He gets ability, according to joining team
-
-- Jackal: ability to kill  
-- Impostor: ability to kill and sabotage/ no ability (depends by option)  
-- Crewmate: no ability, no tasks  
-
-## Puppeteer
-### **Team: Neutral**
-Puppeteer is neutral role has unique win condition.  
-He gets enough points that set in settings to win.  
-
-He can get point by two way.(2. is only allowed if puppeteer is alive)  
-1. Get killed his dummy doll(sampled player becomes dead if puppeteer is alive)
-2. Get exiled player who are sampled(except jackal and impostor)
-
-Puppeteer can take sample from player and create dummy doll from sample.  
-Puppeteer can control dummy doll with far sight.  
-While controlling dummy doll, Puppeteer becomes invisible.  
-Dummy doll can be controlled by WASD and E/SPACE(lift up/down,open doors).
-
-Laughing sound will be played on meeting start if sampled player is killed and Puppeteer is alive.
-Puppeteer can see arrows that point to killable players.  
-
 ## Lovers
 ### **Team: Lovers (and secondary team)**
 There are always two Lovers which are linked together.\
@@ -86,8 +54,6 @@ You can enable an exclusive chat only for Lovers\
 | Lovers Spawn Chance               |                                                -                                                |
 | Chance That One Lover Is Impostor |                                                -                                                |
 | Both Lovers Die                   |                    Whether the second Lover suicides when the first one dies                    |
-| Lovers Can Have Another Role      |                        If set to true, the Lovers can have a second role                        |
-| Lovers Can Win With Crew          | When false, the Lovers are treated as a separate team. (True: original TheOtherRoles behavior.) |
 | Lovers Tasks Are Counted          |                 Whether the Lovers' tasks count toward overall task completion.                 |
 | Enable Lover Chat                 |                                                -                                                |
 -----------------------
@@ -277,17 +243,3 @@ The Plague Doctor is a neutral role whose goal is to infect every living player.
 The Plague Doctor is still able to win even if dead. Furthermore, if killed, their killer is automatically infected.
 
 A set period of time after each meeting, players are immune from infection, letting them get safely away from potentially infected players.
-
-## Fox
-### **Team: Neutral**
-
-Created by [haoming37](https://github.com/haoming37)
-
-The Fox is a Neutral role whose goal is to keep themselves hidden from both the Crew and Impostors while completing their own tasks. The Fox is always aware of where any threats are, and has numerous abilities to protect themselves.
-
-## Immoralist
-### **Team: Neutral**
-
-Created by [haoming37](https://github.com/haoming37)
-
-The Immoralist's objective is to support the Fox in any way they can, even if it means sacrificing their own life.
