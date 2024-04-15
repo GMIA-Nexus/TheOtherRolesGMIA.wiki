@@ -359,3 +359,6 @@ The Assistant does not have ability to kill Crewmate, but has ability to fake pa
 2. The Assistant has portable admin.
 3. The Assistant can see arrow pointing towards the killer.
 4. The Assistant can morph to killer.  
+
+## Undertaker
+The Undertaker is an Impostor who is capable of dragging dead bodies.
