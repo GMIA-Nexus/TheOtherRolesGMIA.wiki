@@ -350,6 +350,7 @@ The Evil Tracker can track players during meeting by pressing the button
 ![9e52bea5dc251fe03a1b459ca05ca16](https://github.com/dabao40/TheOtherRolesGMIA/assets/73883362/249ba43b-c9bb-409b-bf55-83011c7f44ae)
 
 ## Mimic
+### **Team: Impostors**
 The Mimic is a pair of Impostors.  
 The Killer has the ability to kill players and erase the dead body automatically.  
 The Killer will also morph into the victim's costume.  
@@ -361,4 +362,5 @@ The Assistant does not have ability to kill Crewmate, but has ability to fake pa
 4. The Assistant can morph to killer.  
 
 ## Undertaker
+### **Team: Impostors**
 The Undertaker is an Impostor who is capable of dragging dead bodies.
