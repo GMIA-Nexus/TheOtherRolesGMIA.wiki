@@ -361,3 +361,13 @@ The Sprinter is a Crewmate role with the ability to sprint for a short while.
 While the Sprinter activates its skill, the Sprinter will turn invisible and that no one except for the dead players and itself will be able to see the Sprinter.  
 The Sprinter, unlike the Ninja, won't get a speed bonus and cannot be targeted while sprinting.  
 The Sprinter can deactivate its skill by pressing the button again.  
+
+## Teleporter
+### **Team: Crewmates**
+The Teleporter is capable of choosing two players as their target and swap their positions.
+
+## Prophet
+### **Team: Crewmates**
+The Prophet is a Crewmate that has the ability to examine several players.  
+If that player is capable of killing (or is a Neutral role or is a powerful Crewmate role), that player's name will be shown as red in the Prophet's pov. 
+ The Prophet may not be able to start an emergency meeting depending on the options, and may be revealed to those who can kill after several examinations.
