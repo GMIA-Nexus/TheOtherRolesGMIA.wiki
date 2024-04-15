@@ -369,5 +369,5 @@ The Teleporter is capable of choosing two players as their target and swap their
 ## Prophet
 ### **Team: Crewmates**
 The Prophet is a Crewmate that has the ability to examine several players.  
-If that player is capable of killing (or is a Neutral role or is a powerful Crewmate role), that player's name will be shown as red in the Prophet's pov. 
- The Prophet may not be able to start an emergency meeting depending on the options, and may be revealed to those who can kill after several examinations.
+If that player is capable of killing (or is a Neutral role or is a powerful Crewmate role), that player's name will be shown as red in the Prophet's pov.  
+The Prophet may not be able to start an emergency meeting depending on the options, and may be revealed to those who can kill after several examinations.
