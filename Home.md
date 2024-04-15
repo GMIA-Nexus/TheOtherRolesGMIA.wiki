@@ -27,3 +27,5 @@ Welcome to the The-Other-Roles-GM-IA wiki!
 | [Bomber](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Bomber)                                                | [Sherlock](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Crewmate-Roles#Sherlock)             |                                        |           |
 | [Trappper](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Trapper)|  [Sprinter](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Crewmate-Roles#sprinter)         | | |
 [Evil Yasuna](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Yasuna) | [Yasuna](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Crewmate-Roles#Yasuna)
+[Undertaker](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Impostor-Roles#Undertaker) | [Teleporter](https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Crewnate-Roles#Teleporter)
+| (https://github.com/dabao40/The-Other-Roles-GM-IA/wiki/Crewmate-Roles#Prophet)
