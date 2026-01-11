@@ -1,31 +1,3 @@
-## Guesser
-### **Team: Crewmates or Impostors**
-The Guesser can be a Crewmate or an Impostor (depending on the settings).\
-The Guesser can shoot players during the meeting, by guessing its role. If the guess is wrong, the Guesser dies instead.\
-You can select how many players can be shot per game and if multiple players can be shot during a single meeting.\
-The guesses Impostor and Crewmate are only right, if the player is part of the corresponding team and has no special role.\
-You can only shoot during the voting time.\
-Depending on the options, the Guesser can't guess the shielded player and depending on the Medic options the Medic/shielded player might be notified (no one will die, independently of what the Guesser guessed).\
-\
-**NOTE:**
-- If a player gets shot, you'll get back your votes
-- You can't guess the role **Lover**, you'll have to guess the primary role of one of the Lovers, to kill both of them
-- Jester wins won't be triggered, if the Guesser shoots the Jester before the Jester gets voted out
-
-### Game Options
-| Name                                            | Description |
-| ----------------------------------------------- | :---------: |
-| Guesser Spawn Chance                            |      -      |
-| Chance That The Guesser Is An Impostor          |      -      |
-| Guesser Number Of Shots Per Game                |      -      |
-| Guesser Can Shoot Multiple Times Per Meeting    |      -      |
-| Guesses Visible In Ghost Chat                   |      -      |
-| Guesses Ignore The Medic Shield                 |      -      |
-| Evil Guesser Can Guess The Spy                  |      -      |
-| Both Guesser Spawn Rate                         |      -      |
-| Guesser Can't Guess Snitch When Tasks Completed |      -      |
------------------------
-
 ## Yasuna
 ### **Team: Crewmates or Impostors**
 The Yasuna is capable of voting someone out automatically regardless of the other votes.  
@@ -35,14 +7,16 @@ The Yasuna only has a specific amount of special votes, and should be used prope
 | ----------------------------------------------- | :---------: |
 | Yasuna Spawn Chance |      -      |
 | Chance That The Yasuna Is An Impostor   |      -      |
+| Yasuna Number Of Special Votes |      -      |
 | Use Specific Message To Indicate Special Vote   |      -      |
 -----------------------
 
 ## Seer
 ### **Team: Crewmates**
-The Seer has two abilities (one can activate one of them or both in the options).
-The Seer sees the souls of players that died a round earlier, the souls slowly fade away.
+The Seer sees the souls of players that died a round earlier the souls slowy fade away.
 The Seer gets a blue flash on their screen, if a player dies somewhere on the map.
+According to the options, the Seer gets to see how many players each team has killed during the meeting.
+For example, 2 Sheriff kills and 1 Jackal kill will get to see Crewmate: 2, Jackal: 1.
 
 ### Game Options
 | Name                     |                              Description                               |
@@ -51,6 +25,7 @@ The Seer gets a blue flash on their screen, if a player dies somewhere on the ma
 | Seer Mode                |   Options: Show death flash and souls, show death flash, show souls    |
 | Seer Limit Soul Duration |          Toggle if souls should turn invisible after a while           |
 | Seer Soul Duration       | Sets how long it will take the souls to turn invisible after a meeting |
+| Separate Different Killer Teams | Sets whether the Seer can see which team make kills |
 -----------------------
 
 ## Engineer
@@ -58,8 +33,6 @@ The Seer gets a blue flash on their screen, if a player dies somewhere on the ma
 The Engineer (if alive) can fix a certain amount of sabotages per game from anywhere on the map.\
 The Engineer can use vents.\
 If the Engineer is inside a vent, depending on the options the members of the team Jackal/Impostors will see a blue outline around all vents on the map (in order to warn them).
-Because of the vents the Engineer might not be able to start some tasks using the "Use" button, you can double-click on the tasks instead.\
-\
 **NOTE:**
 - The kill button of Impostors activates if they stand next to a vent where the Engineer is. They can also kill them there. No other action (e.g. Morphling sample, Shifter shift, ...) can affect players inside vents.
 
@@ -85,7 +58,6 @@ If they try to kill a Crewmate, they die instead.
 | Name                        |                   Description                   |
 | --------------------------- | :---------------------------------------------: |
 | Sheriff Spawn Chance        |                        -                        |
-| Sheriff Number of Shots     | The number of times the Sheriff is able to kill |
 | Sheriff Cooldown            |                        -                        |
 | Neutrals Can Die To Sheriff |                        -                        |
 -----------------------
@@ -93,13 +65,15 @@ If they try to kill a Crewmate, they die instead.
 ## Detective
 ### **Team: Crewmates**
 The Detective can see footprints that other players leave behind.
-The Detective's other feature shows when they report a corpse: they receive clues about the killer's identity. The type of information they get is based on the time it took them to find the corpse.
+The Detective's other feature shows when they report a corpse:  they recieve clues about the killer's identity.
+The type of information they get is based on the time it took them to find the corpse.
+The Detective can also find arrows at the killer's direction on using their ability on the corpse.
 \
 **NOTE:**
 - When people change their colors (because of a morph or camouflage), all the footprints also change their colors (also the ones that were already on the ground). If the effects are over, all footprints switch back to the original color.
 - The Detective does not see footprints of players that sit in vents
 - More information about the [colors](#colors)
-- During the meetings you can see, whether a player wears a darker or a lighter color, represented by (D) or (L) in the names.
+- During the meetings you can see, whether a player wears a darker or a lighter color.
 
 ### Game Options
 | Name                                              |                                                      Description                                                      |
@@ -110,6 +84,8 @@ The Detective's other feature shows when they report a corpse: they receive clue
 | Footprint Duration                                |                                     Sets how long the footprints remain visible.                                      |
 | Time Where Detective Reports Will Have Name       |       The amount of time that the Detective will have to report the body since death to get the killer's name.        |
 | Time Where Detective Reports Will Have Color Type |    The amount of time that the Detective will have to report the body since death to get the killer's color type.     |
+| Inspect Cooldown | - |
+| Inspect Duration | - |
 -----------------------
 
 ## Sherlock
