@@ -342,8 +342,10 @@ The Sprinter can deactivate its skill by pressing the button again.
 ### **Team: Crewmates**
 The Teleporter is capable of choosing two players as their target and swap their positions.
 
-## Prophet
+## Archaeologist
 ### **Team: Crewmates**
-The Prophet is a Crewmate that has the ability to examine several players.  
-If that player is capable of killing (or is a Neutral role or is a powerful Crewmate role), that player's name will be shown as red in the Prophet's pov.  
-The Prophet may not be able to start an emergency meeting depending on the options, and may be revealed to those who can kill after several examinations.
+The Archaeologist starts with several Antiques left for the Archaeologist to excavate.  
+After each detect, the Archaeologist gains a clue about where the Antiques are.  
+Upon entering a room with the Antique that has been detected, the Antiques will be revealed to the Archaeologist.  
+When the Archaeologist excavates the Antique, a clue whose format goes like "One of (several players) was The (role)" will be provided.  
+When all Antiques have been excavated, the detect and the excavate buttons will be disabled.
