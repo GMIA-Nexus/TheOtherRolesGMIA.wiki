@@ -243,3 +243,19 @@ The Plague Doctor is a neutral role whose goal is to infect every living player.
 The Plague Doctor is still able to win even if dead. Furthermore, if killed, their killer is automatically infected.
 
 A set period of time after each meeting, players are immune from infection, letting them get safely away from potentially infected players.
+
+## Fox
+### **Team: Neutral**
+The Fox is a Neutral role that aims to steal the Impostors or Crewmates' victory.  
+They win alone by completing the special task - the Shrine Visit.  
+They have special strengths to aid them in completing the tasks, such as a remote repair, creating an Immoralist, and stealth.  
+The Fox also sees arrows pointing at the killers to help them survive.
+
+## Yandere
+### **Team: Neutral**
+The Yandere is a Neutral that starts out with a target.  
+The target is unaware of the existence of the Yandere, and the latter's goal is to eliminate all other killers.  
+If all killers apart from the crush have been eliminated, the Yandere wins with the crush.  
+All players near the crush within a specific range will be marked as the rivals.  
+Killing the rivals grant a decreased cooldown, while killing an innocent will increase the cooldown.  
+If the crush is dead, the Yandere goes into rampage mode, where the kill cooldown will decrease significantly.
